@@ -7,7 +7,7 @@ It's a CLI program that will allow you to keep a neat database of layers to appl
 1. You will need to provide the base icons yourself in a folder called `SourcePack`
 2. Your layers should be in the `Rarities` folder.
 3. If you need to compile yourself the layer applier, a compile.sh file is provided and is meant for Linux, you would need to install Rust for Windows and then run the building command `cargo build release`. Then find the binaries not in the `Binaries` folder but in `./target/release`.
-4. After compiling the binary or downloading it from the [Release](https://github.com/uvsq22200574/DBD_Pack_Creator/releases) page, run the python script to generate the database (if needed) then the binary to apply the layers. A basic database containing the rarities of almost all elements is provided.
+4. After compiling the binary or downloading it from the [Releases](https://github.com/uvsq22200574/DBD_Pack_Creator/releases) page, run the python script to generate the database `elements_layering.json`, or download it from the [Releases](https://github.com/uvsq22200574/DBD_Pack_Creator/releases) page, then the binary to apply the layers. A basic database containing the rarities of almost all elements is provided.
 5. Your pack will be available in `OutputPack`
 
 # How it works
