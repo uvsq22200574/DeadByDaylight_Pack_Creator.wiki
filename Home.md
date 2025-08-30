@@ -1,7 +1,7 @@
 Welcome to the DBD_Pack_Creator wiki!
 
-# What is it
-It's a CLI program that will allow you to keep a neat database of layers to apply to your icons. This is very useful when rarities or icons change. Also, it's mostly a personal project with no real intention of being perfect. Things are bound to change with potential new updates.
+# What is this project about
+It's a CLI program that will allow you to keep a neat database of layers to apply to your icons. This is very useful when rarities or icons change. Also, it's mostly a personal project with no real intention of being perfect. Things are bound to change with potential new updates. For transparency reasons, I decided to disclose that AI was used.
 
 # How to use
 1. You will need to provide the base icons yourself in a folder called `SourcePack`
