@@ -9,6 +9,7 @@ It's a CLI program that will allow you to keep a neat database of layers to appl
 3. If you need to compile the layer applier yourself, a `compile.sh` file is provided (Linux). For Windows, install Rust and run `cargo build --release`. Then find the binaries in `./target/release`.
 4. After compiling the binary or downloading it from the [Releases](https://github.com/uvsq22200574/DBD_Pack_Creator/releases) page, run the Python script to generate `elements_layering.json` or download it from Releases, then run the binary to apply the layers. A basic database containing most element rarities is provided.
 5. Your pack will be available in `OutputPack`.
+6. If you need to change the database, it's not necessary to include the files' extension, since everything is a png. The name of layers are simply the filename for their category.
 
 # Structure
 For Rarities, here are the supported files (perks and powers will be added later):
