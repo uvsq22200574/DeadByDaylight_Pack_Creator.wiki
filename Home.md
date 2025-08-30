@@ -10,6 +10,51 @@ It's a CLI program that will allow you to keep a neat database of layers to appl
 4. After compiling the binary or downloading it from the [Releases](https://github.com/uvsq22200574/DBD_Pack_Creator/releases) page, run the python script to generate the database `elements_layering.json`, or download it from the [Releases](https://github.com/uvsq22200574/DBD_Pack_Creator/releases) page, then the binary to apply the layers. A basic database containing the rarities of almost all elements is provided.
 5. Your pack will be available in `OutputPack`
 
+# Structure
+For Rarities here are the supported files (perks and powers will be added later)
+Rarities/
+├── addons-items-powers
+│   ├── anniversary.png
+│   ├── blood_moon.png
+│   ├── common.png
+│   ├── deprecated.png
+│   ├── event.png
+│   ├── halloween.png
+│   ├── iridescent.png
+│   ├── limited.png
+│   ├── rare.png
+│   ├── uncommon.png
+│   └── very_rare.png
+├── offerings
+│   ├── anniversary.png
+│   ├── blood_moon.png
+│   ├── common.png
+│   ├── deprecated.png
+│   ├── event.png
+│   ├── halloween.png
+│   ├── iridescent.png
+│   ├── rare.png
+│   ├── ring.png
+│   ├── uncommon.png
+│   └── very_rare.png
+
+Temporarely, here's the structure you should have:
+.
+├── binaries
+├── Cargo.lock
+├── Cargo.toml
+├── compile.sh
+├── elements_layering.json
+├── get_elements_layering.py
+├── LICENSE
+├── Output_Pack
+├── Rarities
+├── README.md
+├── SourcePack
+├── src
+├── [Your Binary file]
+└── target
+
 # How it works
 
 * The python script will read every folder and their files to create a JSON database, in which you can place the name of layers to apply. If one already existed, it will keep the existing data. If changes were detected, you will be notified.
