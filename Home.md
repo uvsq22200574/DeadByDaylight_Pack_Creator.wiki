@@ -1,13 +1,16 @@
 Welcome to the DBD_Pack_Creator wiki!
 
+# What is it
+It's a CLI program that will allow you to keep a neat database of layers to apply to your icons. This is very useful when rarities or icons change. Also, it's mostly a personnal project with no real intention of being perfect. Things are bound to change with potential new updates.
+
 # How to use
 1. You will need to provide the base icons yourself in a folder called `SourcePack`
 2. Your layers should be in the `Rarities` folder.
-3. Altough a compile.sh file is provided and is meant for Linux, you would need to install Rust for Windows to run the building command `cargo build release`. You would then find the binaries not in the `Binaries` folder but in `./target/release`.
-4. After compiling the binary, run the python script to generate the database then the binary to apply the layers. A basic database containing the rarities of almost all elements is provided.
+3. If you need to compile yourself the layer applier, a compile.sh file is provided and is meant for Linux, you would need to install Rust for Windows and then run the building command `cargo build release`. Then find the binaries not in the `Binaries` folder but in `./target/release`.
+4. After compiling the binary or downloading it from the [Release](https://github.com/uvsq22200574/DBD_Pack_Creator/releases) page, run the python script to generate the database (if needed) then the binary to apply the layers. A basic database containing the rarities of almost all elements is provided.
 5. Your pack will be available in `OutputPack`
 
 # How it works
-The python script will read every folder and their files to create a JSON database, in which you can place the name of layers to apply. The base icon will always be at the top. Layers are applied from left to right.
 
-### /!\ Things are bound to change
+* The python script will read every folder and their files to create a JSON database, in which you can place the name of layers to apply. If one already existed, it will keep the existing data. If changes were detected, you will be notified.
+* The base icon will always be at the top. Layers are applied from left to right.
