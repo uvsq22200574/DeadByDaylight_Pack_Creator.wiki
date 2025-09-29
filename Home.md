@@ -7,17 +7,18 @@ It's a Rust program that will allow you to keep a neat database of layers to app
 1. You will need to provide the base icons yourself in a folder, the default is `./Source_Pack` and can be changed. The program will stop if it can't find the folder.
 2. Your layers should be in the folder defined in the `settings.json` file. The keys are the game icons folder and the value is the layers folder's path.
 3. If you need to compile the layer applier yourself, a `compile.sh` file is provided (Linux only). For Windows, install Rust and run `cargo build --release`. Then find the binary in `./target/release`. It's recommended to set the build to `release` for performance.
-4. After compiling the binary or downloading it from the [Releases](https://github.com/uvsq22200574/DBD_Pack_Creator/releases) page, run the Python script to generate `elements_layering.json` or download it from [Releases](https://github.com/uvsq22200574/DBD_Pack_Creator/releases), then run the binary to apply the layers.
+4. After compiling the binary or downloading it from the [Releases](https://github.com/uvsq22200574/DBD_Pack_Creator/releases) page, run the Python script to generate or update `elements_layering.json` or download it from [Releases](https://github.com/uvsq22200574/DBD_Pack_Creator/releases).
+5. You can now run the binary to apply the layers.
 > The [Releases](https://github.com/uvsq22200574/DBD_Pack_Creator/releases) version contains mostly factual rarities and layers but it will always contain some specific to you data.
-5. You can apply colors to grayscale images by appending to the layer name a hex color like so `iridescent#FF0000`, as an example here is what a definition looks like
+6. You can apply colors to grayscale images by appending to the layer name a hex color like so `iridescent#FF0000`, as an example here is what a definition looks like
 ```json
 {
   "Limited/iconItems_LimitedVecnaHand": ["limited","template#75003d","limited_bezel_template#bb0061"],
 }
 ```
-6. Your fused icons will be available in `Output_Pack` by default or to the output path if set in `settings.json`.
-7. If you need to change the database, it's not necessary to include the files' extension, since everything is a png. The name of layers are simply the filename for their category.
-8. Paths can be defined on Linux systems using `~/`, for instance if you want to output the icons in the game files directly, set the setting to
+7. Your fused icons will be available in `Output_Pack` by default or to the output path if set in `settings.json`.
+8. If you need to change the database, it's not necessary to include the files' extension, since everything is a png. The name of layers are simply the filename for their category.
+9. Paths can be defined on Linux systems using `~/`, for instance if you want to output the icons in the game files directly, set the setting to
 ```json
 {
   "output_path": "~/.steam/debian-installation/steamapps/common/Dead by Daylight/DeadByDaylight/Content/UI/Icons/",
