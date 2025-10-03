@@ -11,7 +11,7 @@ It's a Rust program that will allow you to keep a neat database of layers to app
 > **Note:** When updating, the Python script rebuilds `elements_layering.json` based on the *current folder contents*.  
 > Any missing files will be removed from the JSON automatically, any existing entry will be kept as it was.
 5. You can now run the binary to apply the layers.
-> The [Releases](https://github.com/uvsq22200574/DBD_Pack_Creator/releases) version contains mostly factual rarities and layers but it will always contain some specific to you data.
+> The [Releases](https://github.com/uvsq22200574/DBD_Pack_Creator/releases) version contains mostly factual rarities and layers, except for perks, but it will always contain some specific to you data.
 6. You can apply colors to grayscale images by appending to the layer name a hex color like so `iridescent#FF0000`, as an example here is what a definition looks like
 ```json
 {
