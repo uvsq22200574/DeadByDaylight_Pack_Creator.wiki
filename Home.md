@@ -11,14 +11,14 @@ It's a Rust program that will allow you to keep a neat database of layers to app
 > **Note:** When updating, the Python script rebuilds `elements_layering.json` based on the *current folder contents*.  
 > Any missing files will be removed from the JSON automatically, any existing entry will be kept as it was.
 5. You can now run the binary to apply the layers.
-> The [Releases](https://github.com/uvsq22200574/DBD_Pack_Creator/releases) version contains mostly factual rarities and layers, except for perks, but it will always contain some specific to you data.
+> The [Releases](https://github.com/uvsq22200574/DBD_Pack_Creator/releases) version contains mostly factual rarities and layers, except for perks and powers, but it will always contain some specific to you data.
 6. You can apply colors to grayscale images by appending to the layer name a hex color like so `iridescent#FF0000`, as an example here is what a definition looks like
 ```json
 {
   "Limited/iconItems_LimitedVecnaHand": ["limited","template#75003d","limited_bezel_template#bb0061"],
 }
 ```
-7. Your fused icons will be available in `Output_Pack` by default or to the output path if set in `settings.json`.
+7. Your fused icons will be available in `Output_Pack` by default or if an incompatible path is found, or to the output path if set in `settings.json`.
 8. If you need to change the database, it's not necessary to include the files' extension, since everything is a png. The name of layers are simply the filename for their category.
 9. Paths can be defined on Linux systems using `~/`, for instance if you want to output the icons in the game files directly, set the setting to
 ```json
