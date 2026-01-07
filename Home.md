@@ -27,6 +27,7 @@ It's a Rust program that will allow you to keep a neat database of layers to app
   "input_path": ""
 }
 ```
+10. As of 2026/01/06, the game fails to use custom power icons in-game for new or reworked killers. See this [link](https://www.reddit.com/r/deadbydaylight/comments/1jxhrn2/reworked_new_killer_power_icons_are_unable_to_be/) for further details
 
 
 # Structure
